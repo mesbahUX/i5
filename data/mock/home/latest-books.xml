@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<zs:searchRetrieveResponse xmlns:zs="http://www.loc.gov/zing/srw/">
+  <zs:version>1.2</zs:version>
+  <zs:numberOfRecords>3</zs:numberOfRecords>
+  <zs:records>
+    <zs:record>
+      <zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+      <zs:recordPacking>xml</zs:recordPacking>
+      <zs:recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>00000cxmxx2200000xax4500</leader>
+          <controlfield tag="RecordNo">1</controlfield>
+          <datafield tag="materialType" ind1="" ind2="">
+            <subfield code="a">Book</subfield>
+          </datafield>
+          <datafield tag="title" ind1="" ind2="">
+            <subfield code="a">انسان ۲۵۰ ساله</subfield>
+          </datafield>
+          <datafield tag="author" ind1="" ind2="">
+            <subfield code="entry">سید علی خامنه‌ای</subfield>
+            <subfield code="faceName">سید علی خامنه‌ای</subfield>
+            <subfield code="facePost">نویسنده</subfield>
+          </datafield>
+          <datafield tag="chapDate" ind1="" ind2="">
+            <subfield code="chapDate">۱۳۹۰</subfield>
+          </datafield>
+          <datafield tag="publisher" ind1="" ind2="">
+            <subfield code="publisher">مؤسسه فرهنگی هنری و انتشارات انقلاب اسلامی</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=pics/book/book1.jpg;</subfield>
+            <subfield code="fileDescription">جلد کتاب</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=media/pdf/pdf1.pdf;</subfield>
+            <subfield code="fileDescription">کتاب</subfield>
+          </datafield>
+        </record>
+      </zs:recordData>
+      <zs:recordPosition>1</zs:recordPosition>
+    </zs:record>
+    <zs:record>
+      <zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+      <zs:recordPacking>xml</zs:recordPacking>
+      <zs:recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>00000cxmxx2200000xax4500</leader>
+          <controlfield tag="RecordNo">2</controlfield>
+          <datafield tag="materialType" ind1="" ind2="">
+            <subfield code="a">Book</subfield>
+          </datafield>
+          <datafield tag="title" ind1="" ind2="">
+            <subfield code="a">داستان راستان</subfield>
+          </datafield>
+          <datafield tag="author" ind1="" ind2="">
+            <subfield code="entry">مرتضی مطهری</subfield>
+            <subfield code="faceName">مرتضی مطهری</subfield>
+            <subfield code="facePost">نویسنده</subfield>
+          </datafield>
+          <datafield tag="chapDate" ind1="" ind2="">
+            <subfield code="chapDate">۱۳۳۹</subfield>
+          </datafield>
+          <datafield tag="publisher" ind1="" ind2="">
+            <subfield code="publisher">انتشارات صدرا</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=pics/book/book2.jpg;</subfield>
+            <subfield code="fileDescription">جلد کتاب</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=media/pdf/pdf2.pdf;</subfield>
+            <subfield code="fileDescription">کتاب</subfield>
+          </datafield>
+        </record>
+      </zs:recordData>
+      <zs:recordPosition>2</zs:recordPosition>
+    </zs:record>
+    <zs:record>
+      <zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+      <zs:recordPacking>xml</zs:recordPacking>
+      <zs:recordData>
+        <record xmlns="http://www.loc.gov/MARC21/slim">
+          <leader>00000cxmxx2200000xax4500</leader>
+          <controlfield tag="RecordNo">3</controlfield>
+          <datafield tag="materialType" ind1="" ind2="">
+            <subfield code="a">Book</subfield>
+          </datafield>
+          <datafield tag="title" ind1="" ind2="">
+            <subfield code="a">نهج البلاغه</subfield>
+          </datafield>
+          <datafield tag="author" ind1="" ind2="">
+            <subfield code="entry">سید رضی</subfield>
+            <subfield code="faceName">سید رضی</subfield>
+            <subfield code="facePost">نویسنده</subfield>
+          </datafield>
+          <datafield tag="chapDate" ind1="" ind2="">
+            <subfield code="chapDate">۱۴۰۰</subfield>
+          </datafield>
+          <datafield tag="publisher" ind1="" ind2="">
+            <subfield code="publisher">انتشارات دارالکتب الاسلامیه</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=pics/book/book3.jpg;</subfield>
+            <subfield code="fileDescription">جلد کتاب</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=media/pdf/pdf1.pdf;</subfield>
+            <subfield code="fileDescription">کتاب</subfield>
+          </datafield>
+        </record>
+      </zs:recordData>
+      <zs:recordPosition>3</zs:recordPosition>
+    </zs:record>
+  </zs:records>
+</zs:searchRetrieveResponse>

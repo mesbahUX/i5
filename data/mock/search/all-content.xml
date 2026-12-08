@@ -1,0 +1,2462 @@
+<?xml version='1.0' encoding='utf-8'?>
+<zs:searchRetrieveResponse xmlns="http://www.loc.gov/MARC21/slim" xmlns:zs="http://www.loc.gov/zing/srw/"><zs:version>1.2</zs:version><zs:numberOfRecords>51</zs:numberOfRecords><zs:records><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">1</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">معارف توحیدی و شناخت خداوند</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">توحید</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:21</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «معارف توحیدی و شناخت خداوند».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content8.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content2.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>1</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">10</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">دانش و آموزه‌های امام صادق (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام احمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام احمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اخلاق</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اخلاق اسلامی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سبک زندگی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:48</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «دانش و آموزه‌های امام صادق (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content16.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>2</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">11</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">زندگی امام کاظم (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد مهدوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد مهدوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سبک زندگی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اخلاق اسلامی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">خانواده</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:51</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «زندگی امام کاظم (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content5.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>3</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">12</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">سیره امام رضا (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام حسینی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام حسینی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مهدویت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">انتظار</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امام زمان</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:54</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «سیره امام رضا (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content1.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>4</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">13</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">معارف امام جواد (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد کریمی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد کریمی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معاد</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">قیامت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:57</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «معارف امام جواد (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content7.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>5</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">14</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">زندگی امام هادی (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام موسوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام موسوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">دعا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">نیایش</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:00</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «زندگی امام هادی (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content15.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>6</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">15</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">سیره امام حسن عسکری (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">احکام</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فقه</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">احکام شرعی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:03</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «سیره امام حسن عسکری (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content25.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>7</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">2</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">زندگی و سیره پیامبر اکرم (ص)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد علی رضایی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد علی رضایی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">پیامبر اکرم</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:24</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «زندگی و سیره پیامبر اکرم (ص)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content24.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content2.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>8</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">3</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">فضائل و سیره امیرالمؤمنین (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام احمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام احمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فضائل</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:27</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «فضائل و سیره امیرالمؤمنین (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content18.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>9</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">30</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">توحید و یکتاپرستی در قرآن کریم</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">توحید</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">خداشناسی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">قرآن</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:06</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره توحید و یکتاپرستی در قرآن کریم.... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content8.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>10</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">32</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">جایگاه امیرالمؤمنین (ع) در مکتب اسلام</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام احمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام احمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امامت و ولایت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امیرالمؤمنین</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امامت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">ولایت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:09</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره جایگاه امیرالمؤمنین (ع) در مکتب اسلام.... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content20.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>11</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">34</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">صلح امام حسن مجتبی (ع) و درس‌های آن</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد کریمی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد کریمی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امام حسن مجتبی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">صلح</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">تاریخ اسلام</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:12</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره صلح امام حسن مجتبی (ع) و درس‌های آن.... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content21.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>12</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">36</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">دعا و ارتباط انسان با خداوند</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">دعا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">نیایش</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">خداشناسی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:15</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره دعا و ارتباط انسان با خداوند.... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content15.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>13</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">38</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">سبک زندگی مؤمنانه و اخلاق اسلامی</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد مهدوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد مهدوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سبک زندگی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اخلاق اسلامی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">خانواده</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:18</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره سبک زندگی مؤمنانه و اخلاق اسلامی.... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content5.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>14</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">4</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">حیات و کرامات حضرت فاطمه زهرا (س)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد مهدوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد مهدوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فاطمه زهرا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">حضرت فاطمه زهرا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فضائل</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:30</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «حیات و کرامات حضرت فاطمه زهرا (س)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content29.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>15</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">5</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">امامت و ولایت در مکتب اهل‌بیت (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام حسینی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام حسینی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امامت و ولایت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امامت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">ولایت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:33</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «امامت و ولایت در مکتب اهل‌بیت (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content20.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>16</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">6</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">زندگی امام حسن مجتبی (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد کریمی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد کریمی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امام حسن مجتبی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:36</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «زندگی امام حسن مجتبی (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content21.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>17</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">7</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">نهضت عاشورا و قیام امام حسین (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام موسوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام موسوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امام حسین</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">عاشورا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:39</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «نهضت عاشورا و قیام امام حسین (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content26.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>18</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">8</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">سیره امام سجاد (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:42</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «سیره امام سجاد (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content23.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>19</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">9</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Videodisc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">معارف امام باقر (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد علی رضایی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد علی رضایی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">قرآن</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">تفسیر</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">تدبر</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:45</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «معارف امام باقر (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content28.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/video/content1.mp4;</subfield>
+						<subfield code="fileDescription">ویدئو</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>20</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">10</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">دانش و آموزه‌های امام صادق (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام احمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام احمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اخلاق</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اخلاق اسلامی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سبک زندگی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:48</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «دانش و آموزه‌های امام صادق (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content16.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>21</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">12</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">سیره امام رضا (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام حسینی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام حسینی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مهدویت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">انتظار</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امام زمان</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:54</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «سیره امام رضا (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content1.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>22</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">14</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">زندگی امام هادی (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام موسوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام موسوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">دعا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">نیایش</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:00</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «زندگی امام هادی (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content15.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>23</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">16</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">تفسیر و تدبر در قرآن کریم</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد علی رضایی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد علی رضایی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">خانواده</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سبک زندگی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اخلاق اسلامی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «تفسیر و تدبر در قرآن کریم».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content2.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>24</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">17</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">آشنایی با مفاهیم اخلاق اسلامی</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام احمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام احمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">تاریخ اسلام</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">عبرت‌های تاریخی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «آشنایی با مفاهیم اخلاق اسلامی».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content4.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>25</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">18</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">آداب و سبک زندگی اسلامی</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد مهدوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد مهدوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اعتقادات</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «آداب و سبک زندگی اسلامی».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content3.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>26</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">19</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">مهدویت و انتظار فرج</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام حسینی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام حسینی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فضائل</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">ذکر</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">صلوات</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «مهدویت و انتظار فرج».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content6.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>27</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">2</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">زندگی و سیره پیامبر اکرم (ص)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد علی رضایی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد علی رضایی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">پیامبر اکرم</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:24</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «زندگی و سیره پیامبر اکرم (ص)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content24.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>28</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">20</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">معاد و زندگی پس از مرگ</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد کریمی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد کریمی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">علوم اسلامی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">علم و دانش</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «معاد و زندگی پس از مرگ».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content13.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>29</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">21</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">دعا و نیایش در فرهنگ اسلامی</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام موسوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام موسوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">توحید</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «دعا و نیایش در فرهنگ اسلامی».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content9.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>30</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">22</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">احکام و فقه کاربردی</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">پیامبر اکرم</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «احکام و فقه کاربردی».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content11.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>31</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">23</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">خانواده در نگاه اسلام</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد علی رضایی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد علی رضایی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فضائل</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «خانواده در نگاه اسلام».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content25.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>32</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">24</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">تاریخ اسلام و عبرت‌های تاریخی</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام احمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام احمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فاطمه زهرا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">حضرت فاطمه زهرا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فضائل</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «تاریخ اسلام و عبرت‌های تاریخی».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content14.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>33</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">25</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">پاسخ به پرسش‌های اعتقادی</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد مهدوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد مهدوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امامت و ولایت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امامت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">ولایت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «پاسخ به پرسش‌های اعتقادی».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content12.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>34</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">26</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">فضائل و آثار ذکر و صلوات</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام حسینی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام حسینی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امام حسن مجتبی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «فضائل و آثار ذکر و صلوات».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content10.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>35</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">27</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">جایگاه علم و دانش در اسلام</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد کریمی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد کریمی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امام حسین</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">عاشورا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «جایگاه علم و دانش در اسلام».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content27.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>36</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">28</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">محبت اهل‌بیت (ع) و آثار آن</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام موسوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام موسوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «محبت اهل‌بیت (ع) و آثار آن».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content19.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>37</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">29</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">صبر، توکل و امید در زندگی مؤمنانه</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">قرآن</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">تفسیر</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">تدبر</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره «صبر، توکل و امید در زندگی مؤمنانه».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content29.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>38</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">31</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">رحمت و اخلاق پیامبر اکرم (ص)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد علی رضایی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد علی رضایی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">پیامبر اکرم</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اخلاق</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">رحمت</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره رحمت و اخلاق پیامبر اکرم (ص).... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content24.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>39</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">32</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">جایگاه امیرالمؤمنین (ع) در مکتب اسلام</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام احمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام احمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امامت و ولایت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امیرالمؤمنین</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امامت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">ولایت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:09</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره جایگاه امیرالمؤمنین (ع) در مکتب اسلام.... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content20.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>40</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">33</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">زندگی و شخصیت حضرت فاطمه زهرا (س)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد مهدوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد مهدوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فاطمه زهرا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">حضرت فاطمه زهرا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فضائل</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره زندگی و شخصیت حضرت فاطمه زهرا (س).... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content29.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>41</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">35</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">عاشورا و پیام‌های قیام امام حسین (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام موسوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام موسوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امام حسین</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">عاشورا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">کربلا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره عاشورا و پیام‌های قیام امام حسین (ع).... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content26.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>42</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">36</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">دعا و ارتباط انسان با خداوند</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">دعا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">نیایش</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">خداشناسی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 01:15</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره دعا و ارتباط انسان با خداوند.... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content15.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>43</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">37</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">آشنایی با مفاهیم قرآن و تدبر در آیات</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد علی رضایی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد علی رضایی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">قرآن</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">تفسیر</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">تدبر</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره آشنایی با مفاهیم قرآن و تدبر در آیات.... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content28.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>44</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">39</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">معاد و باور به زندگی پس از مرگ</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام حسینی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام حسینی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معاد</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">قیامت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">زندگی پس از مرگ</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">مباحث اعتقادی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده محتوای صوتی درباره معاد و باور به زندگی پس از مرگ.... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content7.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>45</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">4</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">حیات و کرامات حضرت فاطمه زهرا (س)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد مهدوی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد مهدوی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فاطمه زهرا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">حضرت فاطمه زهرا</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">فضائل</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:30</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «حیات و کرامات حضرت فاطمه زهرا (س)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content29.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>46</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">6</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">زندگی امام حسن مجتبی (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">استاد کریمی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">استاد کریمی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">امام حسن مجتبی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سخنرانی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:36</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «زندگی امام حسن مجتبی (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content21.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>47</zs:recordPosition>
+		</zs:record><zs:record>
+			<zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+			<zs:recordPacking>xml</zs:recordPacking>
+			<zs:recordData>
+				<record>
+					<leader>00000cxmxx2200000xax4500</leader>
+					<controlfield tag="RecordNo">8</controlfield>
+					<datafield tag="isLatin" ind1="" ind2="">
+						<subfield code="a">fa</subfield>
+					</datafield>
+					<datafield tag="materialType" ind1="" ind2="">
+						<subfield code="a">Sound Disc</subfield>
+					</datafield>
+					<datafield tag="title" ind1="" ind2="">
+						<subfield code="a">سیره امام سجاد (ع)</subfield>
+					</datafield>
+					<datafield tag="author" ind1="" ind2="">
+						<subfield code="entry">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="post">سخنران</subfield>
+						<subfield code="faceName">حجت‌الاسلام والمسلمین محمدی</subfield>
+						<subfield code="facePost">سخنران</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">سیره اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">اهل‌بیت</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">آموزشی</subfield>
+					</datafield>
+					<datafield tag="subject" ind1="" ind2="">
+						<subfield code="a">معارف اسلامی</subfield>
+					</datafield>
+					<datafield tag="publisher" ind1="" ind2=""><subfield code="publisher">سامانه مصباح</subfield></datafield><datafield tag="physicalDesc" ind1="" ind2=""><subfield code="a">مدت‌زمان: 00:42</subfield></datafield><datafield tag="abstract" ind1="" ind2="">
+						<subfield code="a">متن پیاده‌سازی‌شده سخنرانی درباره «سیره امام سجاد (ع)».... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ... ... .... ...</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=pics/content/content23.jpg;</subfield>
+						<subfield code="fileDescription">جلد</subfield>
+					</datafield>
+					<datafield tag="appendix" ind1="" ind2="">
+						<subfield code="fileAddress">Embedded=False;FileAddress=media/audio/content1.mp3;</subfield>
+						<subfield code="fileDescription">صوت</subfield>
+					</datafield>
+				</record>
+			</zs:recordData>
+			<zs:recordPosition>48</zs:recordPosition>
+		</zs:record><zs:record>
+      <zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+      <zs:recordPacking>xml</zs:recordPacking>
+      <zs:recordData>
+        <record>
+          <leader>00000cxmxx2200000xax4500</leader>
+          <controlfield tag="RecordNo">1</controlfield>
+          <datafield tag="materialType" ind1="" ind2="">
+            <subfield code="a">Book</subfield>
+          </datafield>
+          <datafield tag="title" ind1="" ind2="">
+            <subfield code="a">انسان ۲۵۰ ساله</subfield>
+          </datafield>
+          <datafield tag="author" ind1="" ind2="">
+            <subfield code="entry">سید علی خامنه‌ای</subfield>
+            <subfield code="faceName">سید علی خامنه‌ای</subfield>
+            <subfield code="facePost">نویسنده</subfield>
+          </datafield>
+          <datafield tag="chapDate" ind1="" ind2="">
+            <subfield code="chapDate">۱۳۹۰</subfield>
+          </datafield>
+          <datafield tag="publisher" ind1="" ind2="">
+            <subfield code="publisher">مؤسسه فرهنگی هنری و انتشارات انقلاب اسلامی</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=pics/book/book1.jpg;</subfield>
+            <subfield code="fileDescription">جلد کتاب</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=media/pdf/pdf1.pdf;</subfield>
+            <subfield code="fileDescription">کتاب</subfield>
+          </datafield>
+        </record>
+      </zs:recordData>
+      <zs:recordPosition>49</zs:recordPosition>
+    </zs:record><zs:record>
+      <zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+      <zs:recordPacking>xml</zs:recordPacking>
+      <zs:recordData>
+        <record>
+          <leader>00000cxmxx2200000xax4500</leader>
+          <controlfield tag="RecordNo">2</controlfield>
+          <datafield tag="materialType" ind1="" ind2="">
+            <subfield code="a">Book</subfield>
+          </datafield>
+          <datafield tag="title" ind1="" ind2="">
+            <subfield code="a">داستان راستان</subfield>
+          </datafield>
+          <datafield tag="author" ind1="" ind2="">
+            <subfield code="entry">مرتضی مطهری</subfield>
+            <subfield code="faceName">مرتضی مطهری</subfield>
+            <subfield code="facePost">نویسنده</subfield>
+          </datafield>
+          <datafield tag="chapDate" ind1="" ind2="">
+            <subfield code="chapDate">۱۳۳۹</subfield>
+          </datafield>
+          <datafield tag="publisher" ind1="" ind2="">
+            <subfield code="publisher">انتشارات صدرا</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=pics/book/book2.jpg;</subfield>
+            <subfield code="fileDescription">جلد کتاب</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=media/pdf/pdf2.pdf;</subfield>
+            <subfield code="fileDescription">کتاب</subfield>
+          </datafield>
+        </record>
+      </zs:recordData>
+      <zs:recordPosition>50</zs:recordPosition>
+    </zs:record><zs:record>
+      <zs:recordSchema>info:srw/schema/1/marcxml-v1.1</zs:recordSchema>
+      <zs:recordPacking>xml</zs:recordPacking>
+      <zs:recordData>
+        <record>
+          <leader>00000cxmxx2200000xax4500</leader>
+          <controlfield tag="RecordNo">3</controlfield>
+          <datafield tag="materialType" ind1="" ind2="">
+            <subfield code="a">Book</subfield>
+          </datafield>
+          <datafield tag="title" ind1="" ind2="">
+            <subfield code="a">نهج البلاغه</subfield>
+          </datafield>
+          <datafield tag="author" ind1="" ind2="">
+            <subfield code="entry">سید رضی</subfield>
+            <subfield code="faceName">سید رضی</subfield>
+            <subfield code="facePost">نویسنده</subfield>
+          </datafield>
+          <datafield tag="chapDate" ind1="" ind2="">
+            <subfield code="chapDate">۱۴۰۰</subfield>
+          </datafield>
+          <datafield tag="publisher" ind1="" ind2="">
+            <subfield code="publisher">انتشارات دارالکتب الاسلامیه</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=pics/book/book3.jpg;</subfield>
+            <subfield code="fileDescription">جلد کتاب</subfield>
+          </datafield>
+          <datafield tag="appendix" ind1="" ind2="">
+            <subfield code="fileAddress">Embedded=False;FileAddress=media/pdf/pdf1.pdf;</subfield>
+            <subfield code="fileDescription">کتاب</subfield>
+          </datafield>
+        </record>
+      </zs:recordData>
+      <zs:recordPosition>51</zs:recordPosition>
+    </zs:record></zs:records></zs:searchRetrieveResponse>
