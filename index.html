@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>سامانه مصباح</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/home.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div
+        id="header"
+        data-component="components/header.html">
+    </div>
+
+    <main class="home-page">
+
+        <!-- ================== HOME HERO ================== -->
+        <section class="home-hero">
+            <div class="hero-slider">
+
+                <!-- SLIDE 1 -->
+                <div class="hero-slide active"
+                    style="background-image: url('pics/hero/hero1.jpg');">
+
+                    <div class="hero-slide-overlay"></div>
+
+                    <div class="hero-slide-content">
+
+                        <span class="hero-slide-label">
+                            ویژه
+                        </span>
+
+                        <h1>
+                            معارف توحیدی
+                        </h1>
+
+                        <p>
+                            مجموعه‌ای از سخنرانی‌ها و مطالب درباره توحید و شناخت خداوند
+                        </p>
+
+                        <!-- <button class="hero-slide-btn">
+                            مشاهده مطالب
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button> -->
+<a href="content.html?id=1" class="hero-slide-btn" data-media-type="video">
+    مشاهده مطالب
+    <i class="fa-solid fa-arrow-left"></i>
+</a>
+                    </div>
+                </div>
+
+
+                <!-- SLIDE 2 -->
+                 <div class="hero-slide"
+                    style="background-image: url('pics/hero/hero2.jpg');">
+
+                    <div class="hero-slide-overlay"></div>
+
+                    <div class="hero-slide-content">
+
+                        <span class="hero-slide-label">
+                            منتخب
+                        </span>
+
+                        <h1>
+                            امام حسن مجتبی (ع)
+                        </h1>
+
+                        <p>
+                            نگاهی به زندگی، سیره و شخصیت کریم اهل‌بیت
+                        </p>
+
+                        <!-- <button class="hero-slide-btn">
+                            مشاهده مطالب
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button> -->
+<a href="content.html?id=6" class="hero-slide-btn" data-media-type="video">
+    مشاهده مطالب
+    <i class="fa-solid fa-arrow-left"></i>
+</a>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3 -->
+                <div class="hero-slide"
+                    style="background-image: url('pics/hero/hero3.png');">
+
+                    <div class="hero-slide-overlay"></div>
+
+                    <div class="hero-slide-content">
+
+                        <span class="hero-slide-label">
+                            سخنرانی
+                        </span>
+
+                        <h1>
+                            تاریخ امیرالمؤمنین (ع)
+                        </h1>
+
+                        <p>
+                            مجموعه‌ای از سخنرانی‌ها درباره زندگی و تاریخ امیرالمؤمنین
+                        </p>
+
+                        <!-- <button class="hero-slide-btn">
+                            مشاهده مطالب
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button> -->
+<a href="playlist.html?id=2" class="hero-slide-btn">
+    مشاهده مطالب
+    <i class="fa-solid fa-arrow-left"></i>
+</a>
+                    </div>
+                </div>
+
+
+                <!-- SLIDER CONTROLS -->
+
+                <button class="hero-slider-arrow hero-slider-prev"
+                        aria-label="اسلاید قبلی">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <button class="hero-slider-arrow hero-slider-next"
+                        aria-label="اسلاید بعدی">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+
+                <!-- DOTS -->
+
+                <div class="hero-slider-dots">
+
+                    <button class="hero-dot active"
+                            data-slide="0"></button>
+
+                    <button class="hero-dot"
+                            data-slide="1"></button>
+
+                    <button class="hero-dot"
+                            data-slide="2"></button>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= HOME CONTENT ================= -->
+    <section class="home-content">
+
+        <!-- ================= FILTER ================= -->
+
+        <div class="filter-fields">
+
+            <!-- موضوع -->
+            <div class="filter-field">
+
+                <select id="home-topic-filter">
+
+                    <option value="">
+                        همه موضوعات
+                    </option>
+
+                    <option value="quran">
+                        قرآن
+                    </option>
+
+                    <option value="ahlulbayt">
+                        چهارده معصوم
+                    </option>
+
+                    <option value="prophets">
+                        پیامبران
+                    </option>
+
+                    <option value="hadith">
+                        حدیث
+                    </option>
+
+                    <option value="history">
+                        تاریخ
+                    </option>
+
+                    <option value="seerah">
+                        سیره
+                    </option>
+
+                    <option value="arabic">
+                        قواعد عربی
+                    </option>
+
+                    <option value="aqeedah">
+                        کلام و عقاید
+                    </option>
+
+                    <option value="fiqh">
+                        فقه و احکام
+                    </option>
+
+                    <option value="ethics">
+                        اخلاق
+                    </option>
+
+                    <option value="family">
+                        خانواده
+                    </option>
+
+                    <option value="islamic-sciences">
+                        علوم اسلامی
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- نام سخنران -->
+            <div class="filter-field">
+
+                <select id="home-speaker-filter">
+
+                    <option value="">
+                        همه پدید آوران
+                    </option>
+
+                    <option value="speaker1">
+                        سخنران 1
+                    </option>
+
+                    <option value="speaker2">
+                        سخنران 2
+                    </option>
+
+                    <option value="speaker3">
+                        سخنران 3
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- قالب -->
+            <div class="filter-field">
+
+                <select id="home-format-filter">
+
+                    <option value="">
+                        همه قالب‌ها
+                    </option>
+
+                    <option value="video">
+                        ویدیو
+                    </option>
+
+                    <option value="audio">
+                        صوت
+                    </option>
+
+                    <option value="playlist">
+                        مجموعه
+                    </option>
+
+                    <option value="image">
+                        عکس
+                    </option>
+
+                    <option value="book">
+                        کتاب و مقالات
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- فیلترهای فعال -->
+            <div
+                class="active-filters"
+                id="home-active-filters"
+            ></div>
+
+            <!-- دکمه اعمال -->
+            <button
+                type="button"
+                class="filter-button"
+                id="home-apply-filter"
+            >
+
+                <i class="fa-solid fa-sliders"></i>
+
+                <!-- اعمال فیلتر -->
+                 فیلتر
+
+            </button>
+        </div>
+
+        <!-- =====================================================
+            1. NEWEST
+        ====================================================== -->
+
+        <section class="content-group">
+
+            <h2 class="content-group-title">
+                تازه‌‌ها
+            </h2>
+
+            <!-- ---------------- VIDEO ---------------- -->
+            <section class="content-row" data-format="video">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        ویدیو‌ها
+                    </h2>
+
+                    <a
+                        href="results.html?type=newest&format=video"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.latest.video"
+                    data-limit="8"
+                ></div>
+
+            </section>
+
+            <!-- ---------------- AUDIO ---------------- -->
+            <section class="content-row" data-format="audio">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        صوت‌ها
+                    </h2>
+
+                    <a
+                        href="results.html?type=newest&format=audio"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.latest.audio"
+                    data-limit="8"
+                ></div>
+
+            </section>
+
+            <!-- -------------- PLAYLISTS -------------- -->
+            <section class="content-row" data-format="playlist">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        <!-- فهرست‌های پخش -->
+                         مجموعه‌ها
+                    </h2>
+
+                    <a
+                        href="results.html?type=newest&format=playlist"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-xml="data/playlists.xml"
+                    data-type="playlist"
+                ></div>
+
+            </section>
+            
+            <!-- -------------- BOOKS -------------- -->
+            <section class="content-row" data-format="book">
+
+
+                <div class="content-row-header">
+
+                    <h2>
+                        کتاب‌ها و مقالات
+                    </h2>
+                    <a
+                        href="results.html?type=newest&format=book"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.latest.books"
+                    data-limit="6"
+                ></div>
+
+            </section>
+    
+            <!-- ---------------- IMAGE ---------------- -->
+            <section class="content-row" data-format="image">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        تصاویر
+                    </h2>
+
+                    <a
+                        href="results.html?type=newest&format=image"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.latest.image"
+                ></div>
+
+            </section>
+        </section>
+
+        <!-- =====================================================
+            2. MOST VIEWED
+        ====================================================== -->
+        <section class="content-group">
+            <h2 class="content-group-title">
+                پربازدیدها
+            </h2>
+            
+            <!-- ---------------- VIDEO ---------------- -->
+            <section class="content-row" data-format="video">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        ویدیو‌ها
+                    </h2>
+
+                    <a
+                        href="results.html?type=popular&format=video"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.popular.video"
+                    data-limit="8"
+                ></div>
+
+            </section>
+
+            <!-- ---------------- AUDIO ---------------- -->
+            <section class="content-row" data-format="audio">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        صوت‌ها
+                    </h2>
+
+                    <a
+                        href="results.html?type=popular&format=audio"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.popular.audio"
+                    data-limit="8"
+                ></div>
+
+            </section>
+            
+            <!-- -------------- PLAYLISTS -------------- -->
+            <section class="content-row" data-format="playlist">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        <!-- فهرست‌های پخش -->
+                         مجموعه‌ها
+                    </h2>
+
+                    <a
+                        href="results.html?type=popular&format=playlist"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-xml="data/playlists.xml"
+                    data-type="playlist"
+                ></div>
+
+            </section>
+            
+            <!-- -------------- BOOKS -------------- -->
+            <section class="content-row" data-format="book">
+
+
+                <div class="content-row-header">
+
+                    <h2>
+                        کتاب‌ها و مقالات
+                    </h2>
+                    <a
+                        href="results.html?type=popular&format=book"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.popular.books"
+                    data-limit="6"
+                ></div>
+
+            </section>
+
+            <!-- ---------------- IMAGE ---------------- -->
+            <section class="content-row" data-format="image">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        تصاویر
+                    </h2>
+
+                    <a
+                        href="results.html?type=popular&format=image"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.popular.image"
+                ></div>
+
+            </section>
+        </section>
+
+        <!-- =====================================================
+            3. UPCOMING OCCASIONS
+        ====================================================== -->
+        <section class="content-group">
+
+            <h2 class="content-group-title">
+                مناسبت‌های پیش رو
+            </h2>
+
+            <!-- ---------------- TOPICS ---------------- -->
+            <!-- <section class="content-row">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        دسته بندی‌ها
+                    </h2>
+
+                    <a
+                        href="topics.html"
+                        class="view-all"
+                    >
+                        مشاهده همه
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-xml="data/topics.xml"
+                    data-type="topic"
+                ></div>
+
+            </section> -->
+
+            <!-- ---------------- VIDEO ---------------- -->
+            <section class="content-row" data-format="video">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        ویدیو‌ها
+                    </h2>
+
+                    <a
+                        href="results.html?type=upcoming&format=video"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.upcoming.video"
+                    data-limit="8"
+                ></div>
+
+            </section>
+
+            <!-- ---------------- AUDIO ---------------- -->
+            <section class="content-row" data-format="audio">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        صوت‌ها
+                    </h2>
+
+                    <a
+                        href="results.html?type=upcoming&format=audio"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.upcoming.audio"
+                    data-limit="8"
+                ></div>
+
+            </section>
+
+            <!-- -------------- PLAYLISTS -------------- -->
+            <section class="content-row" data-format="playlist">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        <!-- فهرست‌های پخش -->
+                         مجموعه‌ها
+                    </h2>
+
+                    <a
+                        href="results.html?type=upcoming&format=playlist"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-xml="data/playlists.xml"
+                    data-type="playlist"
+                ></div>
+
+            </section>
+            <!-- -------------- BOOKS -------------- -->
+
+            <section class="content-row" data-format="book">
+
+
+                <div class="content-row-header">
+
+                    <h2>
+                        کتاب‌ها و مقالات
+                    </h2>
+                    <a
+                        href="results.html?type=upcoming&format=book"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.upcoming.books"
+                    data-limit="6"
+                ></div>
+
+            </section>
+
+            <!-- ---------------- IMAGE ---------------- -->
+            <section class="content-row" data-format="image">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        تصاویر
+                    </h2>
+
+                    <a
+                        href="results.html?type=upcoming&format=image"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-feed="home.upcoming.image"
+                ></div>
+
+            </section>
+        </section>
+
+
+        <!-- =====================================================
+            4.
+        ====================================================== -->
+        <!-- <section class="content-group">
+
+            <h2 class="content-group-title"></h2> -->
+            
+            <!-- =====================================================
+                4. SPEAKERS
+            ====================================================== -->
+
+            <!-- <section class="content-row">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        پدیدآوران 
+                    </h2>
+
+                    <a
+                        href="speakers.html"
+                        class="view-all"
+                    >
+                        مشاهده همه
+
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-xml="data/speakers.xml"
+                ></div>
+
+            </section> -->
+
+            <!-- =====================================================
+                5. CATEGORIES
+            ====================================================== -->
+
+            <!-- <section class="content-row">
+
+                <div class="content-row-header">
+
+                    <h2>
+                        دسته بندی‌ها
+                    </h2>
+
+                    <a
+                        href="topics.html"
+                        class="view-all"
+                    >
+                        مشاهده همه
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="content-slider"
+                    data-xml="data/topics.xml"
+                    data-type="topic"
+                ></div>
+
+            </section> -->
+            
+        <!-- </section> -->
+
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <div
+        id="footer"
+        data-component="components/footer.html">
+    </div>
+
+    <script src="js/global.js"></script>
+    <script src="js/home.js"></script>
+    <script src="js/ganjineh-parser.js"></script>
+    <script src="js/content-service.js"></script>
+    <script src="js/cards.js"></script>
+    <script src="js/rows.js"></script>
+    <script src="js/home-filter.js"></script>
+    <script src="js/home-content-filter.js"></script>
+    <script src="js/content-actions.js"></script>
+</body>
+
+</html>
